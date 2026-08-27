@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --brand-50: #f0fdf4;
+  --brand-600: #16a34a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1100px 600px at 100% -10%, #dcfce7 0%, transparent 55%),
+    radial-gradient(900px 500px at -10% 0%, #ecfccb 0%, transparent 50%),
+    #f8faf7;
+  min-height: 100vh;
+}
+
+.card {
+  @apply rounded-2xl border border-emerald-100 bg-white/90 shadow-sm backdrop-blur;
+}
+
+.chip {
+  @apply inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+@media print {
+  header,
+  footer,
+  aside,
+  button,
+  nav {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11pt;
+  }
+
+  .card {
+    border: 1px solid #ccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}
